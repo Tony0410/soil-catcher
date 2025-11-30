@@ -1,0 +1,5 @@
+{
+  "name": "Soil Catcher",
+  "description": "Play as a potted plant catching falling soil to grow a procedural fractal tree, with internal thoughts powered by Gemini AI.",
+  "requestFramePermissions": []
+}
